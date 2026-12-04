@@ -3,14 +3,15 @@
 \section{Results on the test split}\label{sec:results}
 \begin{table}[t]
 \centering\small
-\caption{Test split, scored once: TPR (\%) at FPR $10^{-5}$, mean\,$\pm$\,std over 3 seeds; the final design on hls4ml emulation.}
+\setlength{\tabcolsep}{3pt}
+\caption{Test split, scored once: TPR (\%) at FPR $10^{-5}$. Neural-model values are mean\,$\pm$\,std over 3 seeds; lepton count is deterministic. The final design is on hls4ml emulation.}
 \label{tab:results}
 \begin{tabular}{@{}lcccc@{}}
 \toprule
 Design & \Afl & \LQ & \hzero & \hpm \\
 \midrule
-Lepton count            & \ph{\_\_} & \ph{\_\_} & \ph{\_\_} & \ph{\_\_} \\
-Baseline AE             & \ph{\_\_} & \ph{\_\_} & \ph{\_\_} & \ph{\_\_} \\
+Lepton count            & 0.829 & 0.065 & 0.145 & 0.100 \\
+Baseline AE             & \shortstack{0.086\\$\pm$0.011} & \shortstack{0.009\\$\pm$0.002} & \shortstack{0.053\\$\pm$0.007} & \shortstack{0.030\\$\pm$0.004} \\
 \rowcolor{accent!8}
 Final: raw, quartic    & \ph{\_\_} & \ph{\_\_} & \ph{\_\_} & \ph{\_\_} \\
 \bottomrule
