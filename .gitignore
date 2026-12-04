@@ -9,3 +9,10 @@ my_models/
 onnx/
 my_results/
 !capstone/data/
+submissions/
+
+# team workspace: the data and the models are shared through the repo (each file must stay under 100 MB)
+!team/data/
+!team/data/**
+!team/models/
+!team/models/**
